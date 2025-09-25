@@ -24,6 +24,17 @@ const product = [{
     count: 56
   },
   priceCents: 799
+},{
+
+  image :'images/products/black-2-slot-toaster.jpg',
+  name: '2 Slot Toaster - Black',
+  rating :{
+    stars : 5,
+    count: 4546
+  },
+  priceCents: 1999
+
+
 
 
 }];
