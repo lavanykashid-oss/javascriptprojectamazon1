@@ -99,4 +99,4 @@ product.forEach((product) => {
 
 console.log(productsHTML);
 
-document.querySelector('.js-products-grid').innerHTML = productsHTML;
+document.querySelector('.js-product-grid').innerHTML = productsHTML;
