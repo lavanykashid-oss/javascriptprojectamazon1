@@ -89,8 +89,8 @@ const businesscart = new Cart('cart-business');
 
 
 
-console.log(cart);
-console.log(businesscart);
+//console.log(cart);
+//console.log(businesscart);
     
 
 
