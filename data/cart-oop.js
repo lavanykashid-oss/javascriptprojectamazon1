@@ -1,4 +1,4 @@
-function Cart(){
+function Cart(localStorageKey){
    
     const cart = {
 
@@ -6,7 +6,7 @@ function Cart(){
 
     loadFromStorage() {
 
- this.cartItems = JSON.parse(localStorage.getItem('cart-oop'));
+ this.cartItems = JSON.parse(localStorage.getItem(localStorageKey));
 
 if(!this.cartItems){
       this.cartItems = [{
