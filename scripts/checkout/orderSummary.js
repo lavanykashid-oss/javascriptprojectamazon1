@@ -19,6 +19,10 @@ cart.forEach((cartItem) => {
     const productId = cartItem.productId;
     
     const  matchingProduct = getProduct(productId);
+    if(!matchingProduct){
+        //console.log(`Product not found :${productId}`);
+        return;
+    }
     
 
     const deliveryOptionId = cartItem.deliveryOptionId;
@@ -124,6 +128,8 @@ let html = '';
                     </div>`
     });
     return html;
+     
+
 }
 
 document.querySelector('.js-order-summary')
@@ -158,4 +164,3 @@ document.querySelectorAll('.js-delivery-option')
 
   });
 }
-

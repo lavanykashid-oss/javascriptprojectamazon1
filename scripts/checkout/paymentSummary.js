@@ -10,6 +10,10 @@ export function renderPaymentSummary(){
 
     cart.forEach((cartItem) => {
          const product = getProduct(cartItem.productId);
+         if(!product){
+            //console.log('Skipping missing product:',cartItem.productId);
+            return;
+         }
          productPriceCents += product.priceCents * cartItem.quantity;
 
         
